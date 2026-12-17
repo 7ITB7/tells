@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TELLS · the lie-guessing party game</title>
+<meta name="description" content="Record a story, let the machine read your tells, then reveal the truth. A party game, for fun.">
+<meta name="theme-color" content="#0e0d0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0d0c'/%3E%3Cpath d='M6 38h10l5-16 7 28 6-22 5 10h19' fill='none' stroke='%23ff4b2b' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<header class="top">
+  <a class="brand" href="#home" aria-label="TELLS home">
+    <svg viewBox="0 0 48 20" aria-hidden="true"><path d="M1 12h7l3-8 5 14 4-11 3 5h24" /></svg>
+    <span>TELLS</span>
+  </a>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#home" data-tab="home">Play</a>
+    <a href="#lips" data-tab="lips">Lip reader</a>
+    <a href="#board" data-tab="board">Scores</a>
+    <a href="#how" data-tab="how">Is it real?</a>
+  </nav>
+  <a class="gear" href="#settings" aria-label="Settings" data-tab="settings">
+    <span class="spend" id="spendPill" title="AI spend this month"><i></i><b id="spendText">$0.00</b></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg>
+  </a>
+</header>
+
+<main id="view" tabindex="-1"></main>
+
+<footer class="foot">
+  <span class="stampline">For fun only.</span> Nobody, human or machine, reliably spots lies from video. <a href="#how">Why</a>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="ai.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
